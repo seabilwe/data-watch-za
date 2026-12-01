@@ -23,6 +23,15 @@
   "features": 19,
   "label": "OSM 2026-12-01"
  },
+ "reea": {
+  "checked": "2026-12-01",
+  "files": [
+   "Environmental Geographic Information System (url): https://www.dffe.gov.za/egis",
+   "REEA 2025 Quarter 1 Metadata (PDF): https://saeoss.sansa.org.za/dataset/eeac54f3-4f1d-4486-9c28-02aa24fe5298/resource/6eaa026f-707d-4130-a4b7-d2e07604309f/download/reea_or_2025_q1_metadata.pdf",
+   "South African renewable energy EIA application database (SHP): https://environmentza-my.sharepoint.com/personal/gisdocs_environment_gov_za/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fgisdocs%5Fenvironment%5Fgov%5Fza%2FDocuments%2FREEA%2FREEA%5FOR%5F2025%5FQ1%2Ekml&parent=%2Fpersonal%2Fgisdocs%5Fenvironment%5Fgov%5Fza%2FDocuments%2FREEA&ga=1"
+  ],
+  "label": "REEA 2025 Q1"
+ },
  "wdpa": {
   "checked": "2026-12-01",
   "features": 5,
