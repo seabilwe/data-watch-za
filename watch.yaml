@@ -1,0 +1,41 @@
+# DATA-WATCH ZA configuration.
+#
+# Watch areas: polygons whose surroundings are checked. Each needs an id
+# field. buffer_km widens the search so that, for example, a new protected
+# area or EIA application next to a site is reported too.
+areas:
+  - file: areas/demo_sites.geojson
+    id_field: site_id
+    name_field: name
+buffer_km: 5
+
+# Equal-area CRS used for sizes and geometry fingerprints (Albers centred on
+# the Northern Cape, as RE-SITE ZA, GeoReady and SITE-SCREEN ZA).
+crs: "+proj=aea +lat_0=-29 +lon_0=21.5 +lat_1=-25.5 +lat_2=-31.5 +datum=WGS84 +units=m +no_defs"
+
+# Sources. mode "features" downloads the data and compares features inside
+# the watch areas; mode "release" only notices that a new release or file
+# was published (used where the download needs a login).
+sources:
+  wdpa:
+    title: Protected areas (WDPA, South Africa)
+    mode: features
+    cadence: monthly
+    licence: "UNEP-WCMC & IUCN, non-commercial; data are not redistributed here, only IDs and fingerprints"
+  osm_power:
+    title: Power lines and substations (OpenStreetMap)
+    mode: features
+    cadence: continuous
+    licence: "ODbL, (c) OpenStreetMap contributors"
+  reea:
+    title: Renewable energy EIA applications (DFFE REEA)
+    mode: release
+    cadence: quarterly
+    licence: "DFFE terms"
+    catalogue: https://saeoss.sansa.org.za/api/3/action/package_show?id=south_african_renewable_energy_eia_application_database
+  gcca:
+    title: Grid connection capacity (NTCSA GCCA)
+    mode: release
+    cadence: yearly
+    licence: "NTCSA, public"
+    page: https://www.ntcsa.co.za/gcca/
