@@ -1,0 +1,92 @@
+{
+ "555570419": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "DESIG_ENG": "Nature Reserve",
+   "DESIG_TYPE": "National",
+   "GOV_TYPE": "Federal or national ministry or agency",
+   "IUCN_CAT": "Not Reported",
+   "REP_AREA": 42.76577416,
+   "STATUS": "Designated",
+   "STATUS_YR": 2020
+  },
+  "geom": "d28e006b9c96c620",
+  "name": "Karas Nature Reserve",
+  "size": 4276.58,
+  "unit": "ha"
+ },
+ "555570420": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "DESIG_ENG": "Nature Reserve",
+   "DESIG_TYPE": "National",
+   "GOV_TYPE": "Federal or national ministry or agency",
+   "IUCN_CAT": "Not Reported",
+   "REP_AREA": 5.96024621,
+   "STATUS": "Designated",
+   "STATUS_YR": 2020
+  },
+  "geom": "368cc06b50da178e",
+  "name": "Areb Nature Reserve",
+  "size": 596.03,
+  "unit": "ha"
+ },
+ "555570421": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "DESIG_ENG": "Nature Reserve",
+   "DESIG_TYPE": "National",
+   "GOV_TYPE": "Federal or national ministry or agency",
+   "IUCN_CAT": "Not Reported",
+   "REP_AREA": 204.8157786,
+   "STATUS": "Designated",
+   "STATUS_YR": 2020
+  },
+  "geom": "0fab6be4606c2d4f",
+  "name": "Marietjie van Niekerk Nature Reserve",
+  "size": 20481.58,
+  "unit": "ha"
+ },
+ "555570422": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "DESIG_ENG": "Nature Reserve",
+   "DESIG_TYPE": "National",
+   "GOV_TYPE": "Federal or national ministry or agency",
+   "IUCN_CAT": "Not Reported",
+   "REP_AREA": 95.3867775477,
+   "STATUS": "Designated",
+   "STATUS_YR": 2020
+  },
+  "geom": "ad778ac157063061",
+  "name": "Smorgenskadu Nature Reserve",
+  "size": 9538.68,
+  "unit": "ha"
+ },
+ "555571136": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "DESIG_ENG": "Nature Reserve",
+   "DESIG_TYPE": "National",
+   "GOV_TYPE": "Federal or national ministry or agency",
+   "IUCN_CAT": "Not Reported",
+   "REP_AREA": 275.138022928,
+   "STATUS": "Designated",
+   "STATUS_YR": 2019
+  },
+  "geom": "eebe121705245d3b",
+  "name": "Gamsberg Nature Reserve",
+  "size": 27513.43,
+  "unit": "ha"
+ }
+}

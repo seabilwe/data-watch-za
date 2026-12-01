@@ -1,0 +1,268 @@
+{
+ "way/1092490728": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "substation",
+   "voltage": "220000"
+  },
+  "geom": "3f63841ed9a1ecc4",
+  "name": "Groeipunt Substation",
+  "size": 3.47,
+  "unit": "ha"
+ },
+ "way/1092490729": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "132000"
+  },
+  "geom": "b41c7c2c0e938c7e",
+  "name": null,
+  "size": 12.936,
+  "unit": "km"
+ },
+ "way/1120751449": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "220000"
+  },
+  "geom": "881521c565f8b873",
+  "name": null,
+  "size": 93.957,
+  "unit": "km"
+ },
+ "way/1120751452": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "substation",
+   "voltage": "220000"
+  },
+  "geom": "690e193647e463dd",
+  "name": "Gamsberg",
+  "size": 0.49,
+  "unit": "ha"
+ },
+ "way/1120751453": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "220000"
+  },
+  "geom": "1474570d5b404b6f",
+  "name": null,
+  "size": 19.448,
+  "unit": "km"
+ },
+ "way/1120758604": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "minor_line",
+   "voltage": "66000"
+  },
+  "geom": "dc3aabb32024e285",
+  "name": null,
+  "size": 16.786,
+  "unit": "km"
+ },
+ "way/1120758605": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "minor_line",
+   "voltage": "66000"
+  },
+  "geom": "3aebf414cf67ea79",
+  "name": null,
+  "size": 8.9,
+  "unit": "km"
+ },
+ "way/115322245": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "operator": "Eskom",
+   "power": "line",
+   "voltage": "220000"
+  },
+  "geom": "417953de6d47b26b",
+  "name": null,
+  "size": 58.207,
+  "unit": "km"
+ },
+ "way/1168348858": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "66000"
+  },
+  "geom": "5f83ae34ba9262ad",
+  "name": null,
+  "size": 3.312,
+  "unit": "km"
+ },
+ "way/1276783618": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "132000"
+  },
+  "geom": "a27106f9a8cc882b",
+  "name": null,
+  "size": 7.121,
+  "unit": "km"
+ },
+ "way/1326200621": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "substation",
+   "voltage": null
+  },
+  "geom": "8999443023cc3533",
+  "name": null,
+  "size": 0.02,
+  "unit": "ha"
+ },
+ "way/1329362728": {
+  "areas": [
+   "C"
+  ],
+  "attrs": {
+   "operator": "Eskom",
+   "power": "line",
+   "voltage": "220000"
+  },
+  "geom": "1614961a9e58f17a",
+  "name": null,
+  "size": 40.665,
+  "unit": "km"
+ },
+ "way/1348904894": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": null
+  },
+  "geom": "30ffae1ce6a0dc83",
+  "name": null,
+  "size": 2.515,
+  "unit": "km"
+ },
+ "way/233983412": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "66000"
+  },
+  "geom": "97640bad286b2dee",
+  "name": null,
+  "size": 15.96,
+  "unit": "km"
+ },
+ "way/233983414": {
+  "areas": [
+   "A"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "substation",
+   "voltage": "66000"
+  },
+  "geom": "0ee97b1ae4ede26c",
+  "name": null,
+  "size": 0.08,
+  "unit": "ha"
+ },
+ "way/663042847": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "400000"
+  },
+  "geom": "5d2b5493dd207075",
+  "name": null,
+  "size": 88.596,
+  "unit": "km"
+ },
+ "way/663042848": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "400000"
+  },
+  "geom": "14aaf5e37e3f9e61",
+  "name": null,
+  "size": 67.635,
+  "unit": "km"
+ },
+ "way/663042849": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "substation",
+   "voltage": "400000"
+  },
+  "geom": "8798e4d8d283a206",
+  "name": "Niewehoop Substation",
+  "size": 5.95,
+  "unit": "ha"
+ },
+ "way/663042850": {
+  "areas": [
+   "B"
+  ],
+  "attrs": {
+   "operator": null,
+   "power": "line",
+   "voltage": "400000"
+  },
+  "geom": "c81246651ccdf9e1",
+  "name": null,
+  "size": 258.842,
+  "unit": "km"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "gcca": {
+  "checked": "2026-12-01",
+  "files": [
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2022-Update-Light-Load-Interactive-Map.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2022-Update-Midday-Load-Interactive-Map.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2022UpdateRevision-1.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2023-Phase2-1.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2025-GIS.zip",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA2016ReportREV2-1.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA2022Document-Jun2015.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA_2025_Results_Report.xlsx",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA_Launch_Present9Feb-1.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA\u20132022UpdateSummary-1.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/07/Generation-Connection-Capacity-Assessment-GCCA-2024.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2024/07/Generation_Connection_Capacity_AssessmentGCCA-2025.pdf",
+   "https://www.ntcsa.co.za/wp-content/uploads/2025/11/27.1-GCCA_2025_Update_31102025_publish.pdf"
+  ],
+  "label": "GCCA 2025 (13 files, 9fb0c0d0)"
+ },
+ "osm_power": {
+  "checked": "2026-12-01",
+  "features": 19,
+  "label": "OSM 2026-12-01"
+ },
+ "wdpa": {
+  "checked": "2026-12-01",
+  "features": 5,
+  "label": "WDPA Dec2026"
+ }
+}
