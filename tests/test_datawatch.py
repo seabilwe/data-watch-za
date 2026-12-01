@@ -222,3 +222,14 @@ def test_search_bbox_covers_buffered_areas():
 @pytest.mark.parametrize("key", ["wdpa", "osm_power", "reea", "gcca"])
 def test_every_configured_source_has_a_fetcher(key):
     assert key in sources.FETCHERS
+
+
+def test_pick_package_from_search():
+    payload = {"result": {"results": [
+        {"title": "South African Protected Areas Database", "name": "sapad"},
+        {"title": "South African Renewable Energy EIA Application Database", "name": "x",
+         "resources": []},
+    ]}}
+    assert sources.pick_package(payload)["result"]["name"] == "x"
+    with pytest.raises(RuntimeError):
+        sources.pick_package({"result": {"results": [{"title": "Other", "name": "o"}]}})

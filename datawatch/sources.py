@@ -198,8 +198,32 @@ def parse_ckan(payload: dict) -> tuple[str, list[str]]:
     return label, sorted(files)
 
 
+REEA_TITLE = re.compile(r"renewable energy eia application", re.I)
+
+
+def pick_package(search_payload: dict) -> dict:
+    """The REEA dataset from a CKAN package_search response."""
+    for pkg in search_payload["result"]["results"]:
+        if REEA_TITLE.search(pkg.get("title") or "") or REEA_TITLE.search(pkg.get("name", "").replace("_", " ")):
+            return {"result": pkg}
+    raise RuntimeError("REEA dataset not found in the catalogue search")
+
+
 def reea(cfg, bbox, today=None) -> Release:
-    label, files = parse_ckan(_get(cfg["catalogue"]).json())
+    """Ask the catalogue for the dataset by name; fall back to a search."""
+    errors = []
+    try:
+        payload = _get(cfg["catalogue"]).json()
+    except requests.RequestException as e:
+        errors.append(f"package_show: {e}")
+        base = cfg["catalogue"].split("/api/")[0]
+        url = f"{base}/api/3/action/package_search"
+        try:
+            payload = pick_package(_get(url, params={"q": "Renewable Energy EIA Application", "rows": 20}).json())
+        except (requests.RequestException, RuntimeError, KeyError) as e2:
+            errors.append(f"package_search: {e2}")
+            raise RuntimeError("; ".join(errors))
+    label, files = parse_ckan(payload)
     return Release(label=label, url=cfg["catalogue"], files=files,
                    note="Download from https://egis.environment.gov.za (free registration).")
 
