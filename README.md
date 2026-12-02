@@ -1,7 +1,7 @@
 # DATA-WATCH ZA
 
 Scheduled checks of the open data behind renewable energy site screening in
-South Africa. Once a month a GitHub Action looks for new releases of
+South Africa. Once a month, a GitHub Action looks for new releases of
 protected areas, power infrastructure, environmental applications and grid
 capacity, compares what lies in and around each watched site with the last
 run, and opens an issue listing what changed, site by site.
@@ -47,7 +47,7 @@ stays a few kilobytes.
 **On GitHub:** Actions → *Data watch* → *Run workflow*. Scheduled runs happen
 on the 2nd of each month. Each run commits `state/` and a dated report in
 `reports/`, and opens an issue labelled `data-change` when anything near a
-site changed. GitHub emails issue notifications, so changes arrive in your inbox.
+site changes. GitHub emails issue notifications, so changes arrive in your inbox.
 
 **Locally:**
 
@@ -58,7 +58,7 @@ python -m datawatch --only gcca  # one source
 python -m pytest -q              # offline tests, no network needed
 ```
 
-The first run records a baseline. Changes are reported from the second run on.
+The first run records a baseline. It reports changes starting with the second run.
 
 ## Watch your own sites
 
