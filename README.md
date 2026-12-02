@@ -97,6 +97,14 @@ datawatch/cli.py      the run: fetch, compare, save state, report
 * OpenStreetMap is edited by volunteers. A change there is a prompt to look,
   not proof that something was built.
 
+## How to cite
+
+If you use this work in a report, paper, presentation or another tool, please cite it:
+
+> Tilodi, S.P.L. (2026). *DATA-WATCH ZA: monitoring of renewable energy site data* (Version 0.1.0) [Computer software]. https://github.com/seabilwe/data-watch-za
+
+GitHub's **Cite this repository** button (from `CITATION.cff`) gives the same citation in APA and BibTeX. Keep the licence and copyright notice in any copy or adaptation. Maps and figures on [seabilwe.github.io](https://seabilwe.github.io) follow the [site's usage terms](https://seabilwe.github.io/license.html).
+
 ## Credits
 
 Built by Seabilwe Tilodi. Data: UNEP-WCMC & IUCN Protected Planet (WDPA),

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and keep the licence notice."
+type: software
+title: "DATA-WATCH ZA: monitoring of renewable energy site data"
+abstract: "Monthly GitHub Action that checks protected areas, OpenStreetMap power infrastructure, DFFE REEA and NTCSA GCCA releases near watched sites and reports changes."
+authors:
+  - family-names: Tilodi
+    given-names: "Seabilwe P. L."
+version: "0.1.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/seabilwe/data-watch-za"
+url: "https://seabilwe.github.io/models-site-screening.html"
+keywords: [GIS, renewable energy, data monitoring, GitHub Actions, South Africa]
