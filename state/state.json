@@ -1,6 +1,6 @@
 {
  "gcca": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "files": [
    "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2022-Update-Light-Load-Interactive-Map.pdf",
    "https://www.ntcsa.co.za/wp-content/uploads/2024/06/GCCA-2022-Update-Midday-Load-Interactive-Map.pdf",
@@ -19,12 +19,12 @@
   "label": "GCCA 2025 (13 files, 9fb0c0d0)"
  },
  "osm_power": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "features": 19,
-  "label": "OSM 2026-12-01"
+  "label": "OSM 2026-12-03"
  },
  "reea": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "files": [
    "Environmental Geographic Information System (url): https://www.dffe.gov.za/egis",
    "REEA 2025 Quarter 1 Metadata (PDF): https://saeoss.sansa.org.za/dataset/eeac54f3-4f1d-4486-9c28-02aa24fe5298/resource/6eaa026f-707d-4130-a4b7-d2e07604309f/download/reea_or_2025_q1_metadata.pdf",
